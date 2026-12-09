@@ -1,5 +1,5 @@
-#Tito's x Off the Couch, Into Community
-DC Black Pride Weekend 2027 and all year
+**Tito's x Off the Couch, Into Community
+**DC Black Pride Weekend 2027 and all year
 
 A sponsor page made for Tito's Handmade Vodka. It shows Tito's what they get by partnering with Soft Queer Wealth and The Mahogany Pages: front-and-center access to Black queer women who already love Tito's, at DC Black Pride Weekend 2027 and across a full 2027 calendar of events.
 
