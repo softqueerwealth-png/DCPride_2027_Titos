@@ -1,11 +1,13 @@
-**Tito's x Off the Couch, Into Community
-**DC Black Pride Weekend 2027 and all year
+Tito's x Off the Couch, Into Community
+DC Black Pride Weekend 2027 and all year
 
 A sponsor page made for Tito's Handmade Vodka. It shows Tito's what they get by partnering with Soft Queer Wealth and The Mahogany Pages: front-and-center access to Black queer women who already love Tito's, at DC Black Pride Weekend 2027 and across a full 2027 calendar of events.
 
 An independent community initiative. Not affiliated with official DC Black Pride programming.
 
-Live link (once uploaded): https://softqueerwealth-png.github.io/TheMahoganyPages_Pride2027/titos/
+Repository: https://github.com/softqueerwealth-png/DCPride_2027_Titos
+
+Live link (once GitHub Pages is on): https://softqueerwealth-png.github.io/DCPride_2027_Titos/
 
 What's on the page
 
@@ -28,9 +30,10 @@ Collective	$10,000
 All prices are starting points. Final quotes follow a call. A year-round package across the full 2027 calendar is quoted separately.
 
 Upload to GitHub
-In the TheMahoganyPages_Pride2027 repository, create a folder named titos.
-Upload this index.html and README.md into that folder.
-GitHub Pages serves it at /titos/ within a few minutes. Nothing else needs to change.
+Upload this index.html and README.md to the root of the DCPride_2027_Titos repository (main branch).
+In the repository, go to Settings → Pages.
+Under Build and deployment, choose Deploy from a branch, select main and / (root), and save.
+The page is live at https://softqueerwealth-png.github.io/DCPride_2027_Titos/ within a few minutes.
 
 The page has its images built in, so the file works on its own. Fonts load from Google Fonts.
 
